@@ -1,6 +1,5 @@
 ## Important links:
 Jenkins: [https://jenkins.ctl.io:8443/job/KB/job/KBPipeline/](https://jenkins.ctl.io:8443/job/KB/job/KBPipeline/)
-[Pull Requests tab](https://github.com/CenturyLinkCloud/PublicKB/pulls)
 
 1. Go to [Pull Requests tab](https://github.com/CenturyLinkCloud/PublicKB/pulls).
 2. Open a new pull request by clicking the green "New Pull Reqest" button on the right side of the interface.
